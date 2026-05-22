@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Homes | Inmobiliaria Exclusiva</title>
+    <meta name="description" content="Lumina Homes ofrece propiedades de lujo.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i data-feather="home" style="color: var(--vanilla);"></i> LUMINA HOMES
+            </div>
+            <nav class="nav-links">
+                <a href="#">Inicio</a>
+                <a href="#about">Acerca</a>
+                <a href="#properties">Propiedades</a>
+                <a href="#agents">Agentes</a>
+                <a href="#contact">Contacto</a>
+                <a href="login.html"><button class="btn-login">Encuentra tu hogar</button></a>
+            </nav>
+            <div class="hamburger"><i data-feather="menu"></i></div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-slides">
+            <div class="slide active"
+                style="background-image: url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=2000&auto=format&fit=crop');">
+            </div>
+            <div class="slide"
+                style="background-image: url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=2000&auto=format&fit=crop');">
+            </div>
+            <div class="slide"
+                style="background-image: url('https://images.unsplash.com/photo-1613490908578-8316dfa996df?q=80&w=2000&auto=format&fit=crop');">
+            </div>
+        </div>
+        <div class="carousel-controls">
+            <button class="carousel-btn prev-btn"><i data-feather="chevron-left"></i></button>
+            <button class="carousel-btn next-btn"><i data-feather="chevron-right"></i></button>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <h1>DESCUBRE TU REFUGIO<br> PERFECTO CON NOSOTROS.</h1>
+                <p>Experimenta el pináculo de la vida de lujo con Lumina Homes. Colección curada de propiedades
+                    exclusivas en todo el mundo, seleccionadas con la mayor dedicación.</p>
+                <button class="btn-primary">COMENZAR</button>
+            </div>
+        </div>
+
+        <!-- Floating Search Block -->
+        <div class="search-block">
+            <div class="search-title">Busca propiedades disponibles</div>
+            <div class="search-inputs-wrapper">
+                <div class="search-field">
+                    <input type="text" placeholder="Ubicación">
+                    <i data-feather="map-pin"></i>
+                </div>
+                <div class="search-field">
+                    <select>
+                        <option value="" disabled selected>Tipo de Propiedad</option>
+                        <option>Cualquiera</option>
+                        <option>Casas</option>
+                        <option>Apartamentos</option>
+                    </select>
+                    <i data-feather="home"></i>
+                </div>
+                <div class="search-field">
+                    <select>
+                        <option value="" disabled selected>Presupuesto</option>
+                        <option>Cualquier monto</option>
+                        <option>Desde $1,000,000</option>
+                        <option>Desde $3,000,000</option>
+                    </select>
+                    <i data-feather="dollar-sign"></i>
+                </div>
+                <button class="btn-search">BUSCAR</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Properties -->
+    <section id="properties" class="properties-section">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <span class="section-subtitle">Popular</span>
+                    <h2 class="section-title">Nuestras Propiedades Populares</h2>
+                </div>
+                <a href="#" class="explore-link">Explorar Todo <i data-feather="chevron-right"
+                        style="width: 16px;"></i></a>
+            </div>
+
+            <div class="property-grid">
+                <!-- Propiedad 1 -->
+                <div class="property-card">
+                    <div class="property-img">
+                        <span class="property-status">En Venta</span>
+                        <img src="../lumina-homes/img/Villa Serenity.jpeg" alt="Villa Serenity">
+                    </div>
+                    <div class="property-body">
+                        <h3 class="property-title">Villa Serenity</h3>
+                        <div class="property-location">
+                            <i data-feather="map-pin" style="width: 14px;"></i> Cap Cana, Punta Cana
+                        </div>
+                        <p class="property-desc">Una majestuosa villa caribeña con amplios espacios, acabados de
+                            primera, piscina estilo infinity y acceso directo a la playa.</p>
+                        <div class="property-footer">
+                            <div class="property-price">$2,450,000</div>
+                            <button class="btn-book">Reservar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Propiedad 2 -->
+                <div class="property-card">
+                    <div class="property-img">
+                        <span class="property-status">En Venta</span>
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=800&auto=format&fit=crop"
+                            alt="Oceanfront Estate">
+                    </div>
+                    <div class="property-body">
+                        <h3 class="property-title">Oceanfront Estate</h3>
+                        <div class="property-location">
+                            <i data-feather="map-pin" style="width: 14px;"></i> Casa de Campo, La Romana
+                        </div>
+                        <p class="property-desc">Exclusiva propiedad frente al Mar Caribe con increíbles vistas
+                            panorámicas, muelle privado y elegantes acabados de coralina.</p>
+                        <div class="property-footer">
+                            <div class="property-price">$4,850,000</div>
+                            <button class="btn-book">Reservar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Propiedad 3 -->
+                <div class="property-card">
+                    <div class="property-img">
+                        <span class="property-status">Exclusivo</span>
+                        <img src="https://images.unsplash.com/photo-1600607686527-6fb886090705?q=80&w=800&auto=format&fit=crop"
+                            alt="The Glass Penthouse">
+                    </div>
+                    <div class="property-body">
+                        <h3 class="property-title">The Glass Penthouse</h3>
+                        <div class="property-location">
+                            <i data-feather="map-pin" style="width: 14px;"></i> Piantini, Santo Domingo
+                        </div>
+                        <p class="property-desc">Exclusivo diseño urbano con paredes de cristal y terraza espaciosa con
+                            inigualables vistas panorámicas de la ciudad.</p>
+                        <div class="property-footer">
+                            <div class="property-price">$3,100,000</div>
+                            <button class="btn-book">Reservar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands -->
+    <section class="brands-section">
+        <div class="container">
+            <div class="brands-grid">
+                <div class="brand-item"><i data-feather="aperture" style="width:36px; height:36px;"></i> LUMINA</div>
+                <div class="brand-item"><i data-feather="codepen" style="width:36px; height:36px;"></i> ARCHITECT</div>
+                <div class="brand-item"><i data-feather="hexagon" style="width:36px; height:36px;"></i> ELITE</div>
+                <div class="brand-item"><i data-feather="layers" style="width:36px; height:36px;"></i> GRAND</div>
+                <div class="brand-item"><i data-feather="triangle" style="width:36px; height:36px;"></i> STATE</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About / Services -->
+    <section id="about" class="about-section">
+        <div class="container about-container">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?q=80&w=800&auto=format&fit=crop"
+                    alt="Lumina Dream House">
+            </div>
+            <div class="about-content">
+                <span class="section-subtitle">Nuestros Servicios</span>
+                <h2 class="section-title">Tu casa ideal es nuestra prioridad</h2>
+                <p>En Lumina Homes, redefinimos el concepto de habitabilidad. Ofrecemos mucho más que propiedades;
+                    brindamos espacios arquitectónicos distinguidos, diseñados para elevar tu estilo de vida. La
+                    elegancia artesanal, la transparencia y una dedicación incomparable al servicio, son los pilares de
+                    nuestra agencia boutique de lujo.</p>
+
+                <div class="services-list">
+                    <div class="service-item"><i data-feather="shield"></i> Listados Exclusivos</div>
+                    <div class="service-item"><i data-feather="star"></i> Ofertas Premium</div>
+                    <div class="service-item"><i data-feather="map"></i> Ubicaciones de Élite</div>
+                    <div class="service-item"><i data-feather="award"></i> Certificación de Lujo</div>
+                </div>
+
+                <button class="btn-primary">Explorar Servicios</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Agents Section -->
+    <section id="agents" class="agents-section">
+        <div class="container">
+            <div class="section-header"
+                style="text-align: center; justify-content: center; flex-direction: column; align-items: center; margin-bottom: 40px;">
+                <span class="section-subtitle">Nuestros Expertos</span>
+                <h2 class="section-title">Asesores Inmobiliarios</h2>
+            </div>
+
+            <div class="agents-grid">
+                <!-- Agente 1 -->
+                <div class="agent-card">
+                    <div class="agent-img">
+                        <img src="../lumina-homes/img/Agente inmboliaria 1.jpeg" alt="Julian Vanderbilt">
+                    </div>
+                    <div class="agent-info">
+                        <h3 class="agent-name">Jose Miguel Santana</h3>
+                        <p class="agent-role">Socio Director & Fundador</p>
+                        <p class="agent-desc">Con más de 15 años de experiencia en el mercado de bienes raíces de
+                            ultralujo, Julian conecta propiedades excepcionales con la cartera de clientes privados más
+                            prestigiosos del área.</p>
+                        <a href="mailto:julian@luminahomes.com" class="agent-email"><i data-feather="mail"></i>
+                            josesantana@luminahomes.com</a>
+                    </div>
+                </div>
+
+                <!-- Agente 2 -->
+                <div class="agent-card">
+                    <div class="agent-img">
+                        <img src="../lumina-homes/img/Agente inmboliaria 2.jpeg" alt="Eleanor Sterling">
+                    </div>
+                    <div class="agent-info">
+                        <h3 class="agent-name">Ruth De Los Santos</h3>
+                        <p class="agent-role">Asesora Principal de Lujo</p>
+                        <p class="agent-desc">Especializada en arquitectura contemporánea frente al mar, Eleanor posee
+                            un ojo inigualable para el diseño y una devoción total para cumplir con los estándares de
+                            élite.</p>
+                        <a href="mailto:eleanor@luminahomes.com" class="agent-email"><i data-feather="mail"></i>
+                            ruth@luminahomes.com</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header"
+                style="text-align: center; justify-content: center; flex-direction: column; align-items: center; margin-bottom: 40px;">
+                <span class="section-subtitle">Testimonios</span>
+                <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"La experiencia con Lumina Homes fue impecable. Encontraron exactamente
+                        la villa que buscábamos en tiempo récord, con un nivel de discreción y profesionalismo
+                        envidiable."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=150&auto=format&fit=crop"
+                            alt="Carlos Herrera">
+                        <div>
+                            <h4>Carlos Herrera</h4>
+                            <span>Inversor Privado</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Elevan el estándar inmobiliario al siguiente nivel. El equipo nos
+                        brindó apoyo total desde la búsqueda preliminar hasta el cierre de los contratos internacionales
+                        de nuestra residencia."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=150&auto=format&fit=crop"
+                            alt="Isabella Montenegro">
+                        <div>
+                            <h4>Isabella Montenegro</h4>
+                            <span>Coleccionista de Arte</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"No dudan en ir un paso más allá. Más que vendernos una propiedad, nos
+                        estructuraron un hogar soñado con acceso a las vistas más imponentes de la ciudad."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1564564321837-a57b7070ac4f?q=80&w=150&auto=format&fit=crop"
+                            alt="Michael Dubois">
+                        <div>
+                            <h4>Michael Dubois</h4>
+                            <span>CEO de TechNova</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer EXACTAMENTE como el original -->
+    <footer>
+        <div class="footer-content">
+            <div>
+                <div class="footer-logo">LUMINA HOMES</div>
+                <p>Encontrando la elegancia en cada rincón.</p>
+                <div class="social-icons">
+                    <a href="#"><i data-feather="instagram"></i></a>
+                    <a href="#"><i data-feather="facebook"></i></a>
+                    <a href="#"><i data-feather="twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Enlaces Rápidos</h4>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="#about">Acerca de nosotros</a></li>
+                    <li><a href="#properties">Propiedades</a></li>
+                    <li><a href="login.html">Portal de Clientes</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Contacto</h4>
+                <ul>
+                    <li><i data-feather="phone" style="width: 14px;"></i> +1 (809) 555-1234</li>
+                    <li><i data-feather="mail" style="width: 14px;"></i> info@luminahomes.com</li>
+                    <li style="display: flex; gap: 8px;"><i data-feather="map-pin"
+                            style="width: 14px; flex-shrink: 0; margin-top: 5px;"></i> <span>Piantini, Santo
+                            Domingo<br>República Dominicana</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Lumina Homes. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Initialize Icons -->
+    <script>
+        feather.replace()
+    </script>
+</body>
+
+</html>
